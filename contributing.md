@@ -180,7 +180,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*VRChat · Updated 2026-12-28 · Shared under the MIT License*
+*VRChat · Updated 2026-12-29 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-28*
+*Last updated: 2026-12-29*
